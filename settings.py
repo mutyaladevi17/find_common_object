@@ -165,7 +165,7 @@ def load_ppnet_config(config: configparser.ConfigParser, analysis_directory: str
     # -------------------------------------------------------------------------
     # Training Schedule
     # -------------------------------------------------------------------------
-    cfg.num_train_epochs = 101
+    cfg.num_train_epochs = 51
     cfg.num_warm_epochs = 0
     cfg.push_start = 20
     cfg.push_frequency = 20
@@ -181,7 +181,7 @@ def load_ppnet_config(config: configparser.ConfigParser, analysis_directory: str
     # Visualization & Post-processing
     # -------------------------------------------------------------------------
     cfg.k_nearest = config.getint('ProtopnetAlgorithmParameters', 'Knearest', fallback = 10)
-    cfg.target_accuracy = 0.5
+    cfg.target_accuracy = 0.95
     cfg.postp_l2_margin = 1
 
     return cfg
